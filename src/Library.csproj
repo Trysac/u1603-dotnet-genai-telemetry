@@ -1,0 +1,24 @@
+<!-- Factory-owned file: agents must not edit it. Dependencies are added by the factory
+     (its scripts/AddDependency tool) at exact versions; shared settings live in
+     Directory.Build.props. -->
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>Trysac.DotnetGenaiTelemetry</AssemblyName>
+    <RootNamespace>Trysac.DotnetGenaiTelemetry</RootNamespace>
+    <PackageId>Trysac.DotnetGenaiTelemetry</PackageId>
+    <Version>0.1.0</Version>
+    <Description>An HttpClient handler that records traces and metrics for OpenAI-compatible calls without logging prompts</Description>
+    <Authors>Miguel Gomez</Authors>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/Trysac/u1603-dotnet-genai-telemetry</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Trysac/u1603-dotnet-genai-telemetry</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+</Project>
