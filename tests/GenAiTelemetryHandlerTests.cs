@@ -320,6 +320,8 @@ public sealed class GenAiTelemetryHandlerTests
         {
             ctx.Response.StatusCode = 200;
             ctx.Response.ContentType = "text/event-stream";
+            // More than is sent: on Linux an aborted chunked response still ends with a valid last chunk.
+            ctx.Response.ContentLength64 = 1000;
             await ctx.Response.OutputStream.WriteAsync(Encoding.UTF8.GetBytes("data: partial"));
             await ctx.Response.OutputStream.FlushAsync();
             // Give the client time to receive the headers before the connection is cut mid-stream.
