@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bom xmlns="http://cyclonedx.org/schema/bom/1.6" version="1">
+  <metadata>
+    <component type="application" bom-ref="root">
+      <name>u1603-dotnet-genai-telemetry</name>
+    </component>
+  </metadata>
+  <components>
+    <component type="library" bom-ref="nuget:FSharp.Core@5.0.2">
+      <name>FSharp.Core</name>
+      <version>5.0.2</version>
+      <scope>excluded</scope>
+      <hashes>
+        <hash alg="SHA-512">0e971a8ea10d81bdd55da1f0d4529f552f935b0133724d4f09a8ea2f004056bb5dd657f177b4fc248495641755d665fdfb6838f3eb4882935a54958e6dd32b07</hash>
+      </hashes>
+      <purl>pkg:nuget/FSharp.Core@5.0.2</purl>
+    </component>
+    <component type="library" bom-ref="nuget:FsCheck@3.6.0">
+      <name>FsCheck</name>
+      <version>3.6.0</version>
+      <scope>excluded</scope>
+      <hashes>
+        <hash alg="SHA-512">5e3679b167ff40a2ea07d68c286ec5beb4fff009367cfa34ca046cb629dd05665653c3f711c9af609e54917d1d6882f8f9b65e6a20fd4e191fb46948c7765ec1</hash>
+      </hashes>
+      <purl>pkg:nuget/FsCheck@3.6.0</purl>
+    </component>
+    <component type="library" bom-ref="nuget:FsCheck.Xunit@3.6.0">
+      <name>FsCheck.Xunit</name>
+      <version>3.6.0</version>
+      <scope>excluded</scope>
+      <hashes>
+        <hash alg="SHA-512">f89f6e909f2fefd15cf11c8d5a176ecc7952080f39a5cf04299a9ec2bbbd9c4e84df2b5a0d5764c7d15b8c5c03b0444d2e3e15910d337cc4cb000a3dd79161b5</hash>
+      </hashes>
+      <purl>pkg:nuget/FsCheck.Xunit@3.6.0</purl>
+    </component>
+    <component type="library" bom-ref="nuget:Microsoft.CodeCoverage@18.11.1">
+      <name>Microsoft.CodeCoverage</name>
+      <version>18.11.1</version>
+      <scope>excluded</scope>
+      <hashes>
+        <hash alg="SHA-512">13755d7a4b2bae43747e9fc58ec7ebdf2ada3461db831471de4da98d522885889970272b5d0fc3cfa617eca719a71f0d09fe06f32aa7180e4e9cc6a576cfea8e</hash>
+      </hashes>
+      <purl>pkg:nuget/Microsoft.CodeCoverage@18.11.1</purl>
+    </component>
+    <component type="library" bom-ref="nuget:Microsoft.DotNet.ILCompiler@10.0.14">
+      <name>Microsoft.DotNet.ILCompiler</name>
+      <version>10.0.14</version>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="SHA-512">08343ff97453d494ffd2ef3b8fd7b14750287227a1294cf169ee0a08e5b1090d4f20a6d84b417ca2fc5a0aba91964ca51a66e1cb02b157fcdb6eb12159ae4d5e</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Microsoft.DotNet.ILCompiler@10.0.14</purl>
+    </component>
+    <component type="library" bom-ref="nuget:Microsoft.Extensions.Configuration@10.0.16">
+      <name>Microsoft.Extensions.Configuration</name>
+      <version>10.0.16</version>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="SHA-512">273585bf49cbebd321d6a956e42c548f1a51bc298bcc0a2b5cf7dc6dc06fb71e504e189c0991568cd02aac661a77987a0bdd3a95f2ffef373f596b53ecd6b72d</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Microsoft.Extensions.Configuration@10.0.16</purl>
+    </component>
+    <component type="library" bom-ref="nuget:Microsoft.Extensions.Configuration.Abstractions@10.0.16">
+      <name>Microsoft.Extensions.Configuration.Abstractions</name>
+      <version>10.0.16</version>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="SHA-512">bffc8d9043b10ad1196780708ab8deaa17405b9a4cf57bb002960cb6bc647ded3679b800740ea9b810362c13e293d8960bc7c4e473df9a794182680965230ed0</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.16</purl>
+    </component>
+    <component type="library" bom-ref="nuget:Microsoft.Extensions.Configuration.Binder@10.0.16">
+      <name>Microsoft.Extensions.Configuration.Binder</name>
+      <version>10.0.16</version>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="SHA-512">4a376ebcc91b73cb4e54e2f1b07c29a2e521cf80c5410c32120756deed28573e5b2f6bc1a1c5316387e53b37a6155fca4f1f8793e75a3e39a56f06b93a74078e</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Microsoft.Extensions.Configuration.Binder@10.0.16</purl>
+    </component>
+    <component type="library" bom-ref="nuget:Microsoft.Extensions.DependencyInjection@10.0.16">
+      <name>Microsoft.Extensions.DependencyInjection</name>
+      <version>10.0.16</version>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="SHA-512">96c59e37af596a0979a2163ed9d3c9f9081d02e0c6c2a3e9610986815299fa8f851eb201ed869473d4e99a71fed87149c2db74b19053c4f45156bfb3e074db85</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.16</purl>
+    </component>
+    <component type="library" bom-ref="nuget:Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16">
+      <name>Microsoft.Extensions.DependencyInjection.Abstractions</name>
+      <version>10.0.16</version>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="SHA-512">90a87c8fbf04734f50187e55a7cda91f194f21ae94d6cbd93e918374a48b2bdff7b23d363adf770832c66507bcad7f13d206bc746983e1c389337d36ab0333c7</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16</purl>
+    </component>
+    <component type="library" bom-ref="nuget:Microsoft.Extensions.Diagnostics@10.0.16">
+      <name>Microsoft.Extensions.Diagnostics</name>
+      <version>10.0.16</version>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="SHA-512">510fce924f310960b6bd87d2e4e0dc63ad00d115602bbf52a09b94e7c5c272a53bec1ae37d974b3abea7c2fb3756849f6851be4d4eac5b07c5365bf64eb4bda6</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Microsoft.Extensions.Diagnostics@10.0.16</purl>
+    </component>
+    <component type="library" bom-ref="nuget:Microsoft.Extensions.Diagnostics.Abstractions@10.0.16">
+      <name>Microsoft.Extensions.Diagnostics.Abstractions</name>
+      <version>10.0.16</version>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="SHA-512">cf65ece2f3af605da9b52d23a091736ba5723990def00b8dfbdabe7b8e5406fb1e5d09ad39faf86638e87dd7b612486a4692369d1206a8392bd45e9c9be20485</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Microsoft.Extensions.Diagnostics.Abstractions@10.0.16</purl>
+    </component>
+    <component type="library" bom-ref="nuget:Microsoft.Extensions.Http@10.0.16">
+      <name>Microsoft.Extensions.Http</name>
+      <version>10.0.16</version>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="SHA-512">a3621a22a2edb7b8df1ee784c931af0b5b6876748e74e784967d6c6a0eca9b87717a2e81bd16692470a517a481dab455e8616793b5bf0db1cb121f4e8f875bbe</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Microsoft.Extensions.Http@10.0.16</purl>
+    </component>
+    <component type="library" bom-ref="nuget:Microsoft.Extensions.Logging@10.0.16">
+      <name>Microsoft.Extensions.Logging</name>
+      <version>10.0.16</version>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="SHA-512">b8c164f47e035640cd9598bc95b88d34ec3a9a2af77e3dbaa293477b4c5853cea96f0e0b02dc2e0981aa9507a1814b64eb10e1365a0eb9d872d07da5c56e159a</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Microsoft.Extensions.Logging@10.0.16</purl>
+    </component>
+    <component type="library" bom-ref="nuget:Microsoft.Extensions.Logging.Abstractions@10.0.16">
+      <name>Microsoft.Extensions.Logging.Abstractions</name>
+      <version>10.0.16</version>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="SHA-512">0c1a9fc44e69fe61566eb2440891ed4942f93d856371d15a6c27618a895488c014346008e7a9b6cb128a7295ef59cce0364d18102aae3bd942e648754fd9f38a</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.16</purl>
+    </component>
+    <component type="library" bom-ref="nuget:Microsoft.Extensions.Options@10.0.16">
+      <name>Microsoft.Extensions.Options</name>
+      <version>10.0.16</version>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="SHA-512">3c86102d1c23f14017165f8bcf3b795f1a84b14bd5a0d72b7958389f8da4f5b71276cc484a083ff6e111fb6774bd1bc373f7c755eb3804e8cfdcd513e0a0d676</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Microsoft.Extensions.Options@10.0.16</purl>
+    </component>
+    <component type="library" bom-ref="nuget:Microsoft.Extensions.Options.ConfigurationExtensions@10.0.16">
+      <name>Microsoft.Extensions.Options.ConfigurationExtensions</name>
+      <version>10.0.16</version>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="SHA-512">b5b47c256349aa89db8e5ca21685136c1e3d07cc7ec81677e644a242e0ab070d3229b34fe4c312bcf47ede5377ef48ad346265a08a4d0047338f3167ecaa0d50</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Microsoft.Extensions.Options.ConfigurationExtensions@10.0.16</purl>
+    </component>
+    <component type="library" bom-ref="nuget:Microsoft.Extensions.Primitives@10.0.16">
+      <name>Microsoft.Extensions.Primitives</name>
+      <version>10.0.16</version>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="SHA-512">02c6d29c9d9dfb48cdc2c165e627ddd4bebd97434793bbf24fb704d6700d21b95f9f2dbe4517ed228086110ed998f72181558a80d6f33dad673c65cee7f01818</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Microsoft.Extensions.Primitives@10.0.16</purl>
+    </component>
+    <component type="library" bom-ref="nuget:Microsoft.NET.ILLink.Tasks@10.0.14">
+      <name>Microsoft.NET.ILLink.Tasks</name>
+      <version>10.0.14</version>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="SHA-512">6254da997a6911096ce83616b7b45d52ec160dbd25cb0fef5c2686790a4b0a9b0b99fc06b8290ecffbc81a031357b102b0971abe408e931657bfdb3cadd00791</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/Microsoft.NET.ILLink.Tasks@10.0.14</purl>
+    </component>
+    <component type="library" bom-ref="nuget:Microsoft.NET.Test.Sdk@18.11.1">
+      <name>Microsoft.NET.Test.Sdk</name>
+      <version>18.11.1</version>
+      <scope>excluded</scope>
+      <hashes>
+        <hash alg="SHA-512">5a145965bfa82c00769de6936bbef7bdf3e5f9e2327da32d0d26411c526d59c72dcb43996cf5e2988cc3bf5fddbb1e7f4abdbf1aa284cce4fc538dbde60d4626</hash>
+      </hashes>
+      <purl>pkg:nuget/Microsoft.NET.Test.Sdk@18.11.1</purl>
+    </component>
+    <component type="library" bom-ref="nuget:Microsoft.TestPlatform.ObjectModel@18.11.1">
+      <name>Microsoft.TestPlatform.ObjectModel</name>
+      <version>18.11.1</version>
+      <scope>excluded</scope>
+      <hashes>
+        <hash alg="SHA-512">0963f4c27ea4b752d82933c895065b925b195590eeae3b33857e7e8a341ac454c9e29e923728278ae76d4dcc08c4f5359834c76daec7dc0c10d400b8d0003a6f</hash>
+      </hashes>
+      <purl>pkg:nuget/Microsoft.TestPlatform.ObjectModel@18.11.1</purl>
+    </component>
+    <component type="library" bom-ref="nuget:Microsoft.TestPlatform.TestHost@18.11.1">
+      <name>Microsoft.TestPlatform.TestHost</name>
+      <version>18.11.1</version>
+      <scope>excluded</scope>
+      <hashes>
+        <hash alg="SHA-512">75540c6fc180acbfaf5a04db6213a0b0203580a235979da37ddc3da6f42269eb7921bcf08a84030b36c60d5b7d41e7870ab32785e5b6140f929bdda6c46afedf</hash>
+      </hashes>
+      <purl>pkg:nuget/Microsoft.TestPlatform.TestHost@18.11.1</purl>
+    </component>
+    <component type="library" bom-ref="nuget:coverlet.collector@10.1.0">
+      <name>coverlet.collector</name>
+      <version>10.1.0</version>
+      <scope>excluded</scope>
+      <hashes>
+        <hash alg="SHA-512">4a56022079c163120d494a51ef94a23392449a7c75d69a93f8073f0bf7d4a934c0d1d2cf97d798ce615728abb199084bdd9753425e0f043dd8740c406ae68a2d</hash>
+      </hashes>
+      <purl>pkg:nuget/coverlet.collector@10.1.0</purl>
+    </component>
+    <component type="library" bom-ref="nuget:runtime.win-x64.Microsoft.DotNet.ILCompiler@10.0.14">
+      <name>runtime.win-x64.Microsoft.DotNet.ILCompiler</name>
+      <version>10.0.14</version>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="SHA-512">076f31b32acedcf44518bf7277594b59d5f7ff00131646b13c533756618e146f297f1ee30de6f5633d3dbfa9fecf48cd10f02540ba8ec769e8397c3c6b2b5837</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:nuget/runtime.win-x64.Microsoft.DotNet.ILCompiler@10.0.14</purl>
+    </component>
+    <component type="library" bom-ref="nuget:xunit@2.9.3">
+      <name>xunit</name>
+      <version>2.9.3</version>
+      <scope>excluded</scope>
+      <hashes>
+        <hash alg="SHA-512">4e55d00629cadf92e938f28702a6cb638c6511e9fd4c169f8ecd15e4a9c0e3066ca102d02628ab091e026c85ef387f0dce45b861e24a3f93ff067ae8766d21f5</hash>
+      </hashes>
+      <purl>pkg:nuget/xunit@2.9.3</purl>
+    </component>
+    <component type="library" bom-ref="nuget:xunit.abstractions@2.0.3">
+      <name>xunit.abstractions</name>
+      <version>2.0.3</version>
+      <scope>excluded</scope>
+      <hashes>
+        <hash alg="SHA-512">a68b7523860ec655a321be639b0bef40d6d3ad9de5250fa35069068d613784414cd25e603a70564be1f7aac7b1ebcb3970ee7683ee38be91b3840b7ee36bf02a</hash>
+      </hashes>
+      <purl>pkg:nuget/xunit.abstractions@2.0.3</purl>
+    </component>
+    <component type="library" bom-ref="nuget:xunit.analyzers@1.18.0">
+      <name>xunit.analyzers</name>
+      <version>1.18.0</version>
+      <scope>excluded</scope>
+      <hashes>
+        <hash alg="SHA-512">3ad14c1cdf32a887183fdc1c548809aead3501f4f18a38c0a950f2fd6790552cab0c2d51cc159e40fced2f8f43376b325d16a1f136277ef934df9b3b2fde4465</hash>
+      </hashes>
+      <purl>pkg:nuget/xunit.analyzers@1.18.0</purl>
+    </component>
+    <component type="library" bom-ref="nuget:xunit.assert@2.9.3">
+      <name>xunit.assert</name>
+      <version>2.9.3</version>
+      <scope>excluded</scope>
+      <hashes>
+        <hash alg="SHA-512">fcaab6f1f084ecc8ce578d982d5440273445d16984aac99f966d1c7e93231adcd0da5479998563d7f8b463cb8300e2dcce42f7fe302baf07a17cc0f462880c00</hash>
+      </hashes>
+      <purl>pkg:nuget/xunit.assert@2.9.3</purl>
+    </component>
+    <component type="library" bom-ref="nuget:xunit.core@2.9.3">
+      <name>xunit.core</name>
+      <version>2.9.3</version>
+      <scope>excluded</scope>
+      <hashes>
+        <hash alg="SHA-512">062004bea1afca67b5f70134c1329d0031fe365a18aa292253499c9e688dc97685f47c87984eacaffdc30b9be706482c59a13ac8fc96b332923d202959d45579</hash>
+      </hashes>
+      <purl>pkg:nuget/xunit.core@2.9.3</purl>
+    </component>
+    <component type="library" bom-ref="nuget:xunit.extensibility.core@2.9.3">
+      <name>xunit.extensibility.core</name>
+      <version>2.9.3</version>
+      <scope>excluded</scope>
+      <hashes>
+        <hash alg="SHA-512">91fdec8b46139f66bc27c79935bfb3169c1fa32bc8ad0ee2bcd939658039cae624d5b12d31ee03c49d8217faac4609849c3afb3275b59b1ca505a1d3678a84ac</hash>
+      </hashes>
+      <purl>pkg:nuget/xunit.extensibility.core@2.9.3</purl>
+    </component>
+    <component type="library" bom-ref="nuget:xunit.extensibility.execution@2.9.3">
+      <name>xunit.extensibility.execution</name>
+      <version>2.9.3</version>
+      <scope>excluded</scope>
+      <hashes>
+        <hash alg="SHA-512">c8c6fabcc112952ac4dd67e3ed5e9c8d0dd2e135dd5e946a61e344237cec5f7d6e4ec18c263130ea80f9179bb57079cca6d8e11040a79994ac3f107a0a16470d</hash>
+      </hashes>
+      <purl>pkg:nuget/xunit.extensibility.execution@2.9.3</purl>
+    </component>
+    <component type="library" bom-ref="nuget:xunit.runner.visualstudio@3.1.5">
+      <name>xunit.runner.visualstudio</name>
+      <version>3.1.5</version>
+      <scope>excluded</scope>
+      <hashes>
+        <hash alg="SHA-512">b4a8bb7524f03f89b99bd7973ccd8899ee0a9fbc4d7f8c78cd3f6c74b3bf1b88595674024623135a8499a88fe961355e236ee83cfa8704a608fc38c9f46b1880</hash>
+      </hashes>
+      <purl>pkg:nuget/xunit.runner.visualstudio@3.1.5</purl>
+    </component>
+  </components>
+</bom>
